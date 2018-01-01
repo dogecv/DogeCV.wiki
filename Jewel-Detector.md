@@ -1,0 +1,1 @@
+# Jewel Detector
