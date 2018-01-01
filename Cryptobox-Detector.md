@@ -25,10 +25,11 @@ The detector returns doubles that represent the position of each column along th
 Currently the Cryptobox Detector is still in development so many options are not yet available to it such as down-scaling and quality modes.
 
 ### Position Memory
-As previously described the detector memorizes a number of previous locations of the column to average and smooth it's results. This can tuned via the `trackableMemory` parameter.
+As previously described the detector memorizes a number of previous locations of the column to average and smooth it's results. This can tuned via the `trackableMemory` parameter. The higher this value the smoother the results but the further behind they will be. This also depends on FPS since a higher FPS results in more positions per second. For 7-10 FPS we recommend values between 3-5;
 
 ## Parameters
 - `detectionMode` - Mode used to detect, `RED` and `BLUE` are currently only implemented modes, each representing which color you what to detect.
+- `trackableMemory` - How many positions to keep in memory and average.
 - `rotateMat` - Rotate the image when processing (wont be visible on preview, change this if you see detections working horizontally) [Usually: Landscape = false, Portrait = true]
 
 ## Returned Data
