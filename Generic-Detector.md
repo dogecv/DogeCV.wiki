@@ -34,8 +34,8 @@ _Still have to do this. Theres alot :/_
 
 ## Returned Data
 Currently this detector returns the following:
-- `getLastOrder()` - Get the last known jewel order (`BLUE_RED` or `RED_BLUE`)
-- `getCurrentOrder()` -  Get the current jewel order (`BLUE_RED`, `RED_BLUE` or `UNKNOWN`)
+- `getLocation()` - Get center location of the chosen object (Point)
+- `getRect()` -  Get the full rectangle chosen
 
 
 # Changelogs
