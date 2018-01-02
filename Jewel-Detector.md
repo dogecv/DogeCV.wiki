@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/AhfWrGI.png)
 **STATUS:** _90% Competition Ready_   
-**LAST UPDATED:** _12/31/2017 with DogeCV 1.0_
+**LAST UPDATED:** _1/1/2017 with DogeCV 1.1_
 
 # About
 This detector detects the jewels on their stand and returns their orientation.
@@ -48,3 +48,5 @@ Currently this detector returns the following:
 
 
 # Changelogs
+- **1.1**
+  - Now uses Color Filter API
