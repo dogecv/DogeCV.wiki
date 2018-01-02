@@ -52,3 +52,4 @@ Currently this detector returns the following:
 # Changelogs
 - **1.1**
   - Now uses Color Filter API
+  - Debug Text Cleaned up
