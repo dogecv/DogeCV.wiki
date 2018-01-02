@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/QfRkLt4.jpg)
 **STATUS:** _70% Competition Ready_   
-**LAST UPDATED:** _12/31/2017 with DogeCV 1.0_
+**LAST UPDATED:** _1/1/2018 with DogeCV 1.1_
 
 # About
 The Cryptobox detector is used to get positions of each column inside a cryptobox. This can be used to align your robot with a certain collumn of the cryptobox.
