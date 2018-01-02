@@ -1,5 +1,3 @@
-# 1.1 Feature (Not Yet Published)
-
 # What is it?
 The color filter API is a plug-n-play way to have our detectors (and your own) change how detect color. You can use it in many different ways, either by trying out different filters in our current detectors (however we usually set the defaults to best one for the job), making your own detector using our GenericDetector and feeding in a color filter, making your own color filter and using it in DogeCV, or using these filters in your own custom detector. No matter your use, the Color Filter API makes it easy.
 
