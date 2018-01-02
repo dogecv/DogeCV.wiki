@@ -29,6 +29,8 @@ THis detector is made to be used in the place of a color sensor in order to dete
 _Still have to do this. Theres alot :/_
 
 ## Parameters
+- `colorFilterRed` - Color filter to use for red jewel
+- `colorFilterBlue` - Color filter to use for blue jewel
 - `downScaleFactor` - double representing how much to downscale each frame.
 - `detectionMode` - Mode used to score results, 
   - `MAX_AREA` returns the largest objects in the frame (Good for quick and easy since it doesn't need tuning, but less accurate)
