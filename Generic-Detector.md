@@ -2,6 +2,7 @@
 **STATUS:** _90% Competition Ready_   
 **LAST UPDATED:** _1/1/2018 w/ DogeCV 1.1_
 
+**LEGACY DETECTOR. IS NOT A `DogeCVDetector` AS OF YET**
 # About
 This detector is made for those who want to detector another object this year (such as relic) or want to get into OpenCV. This class can be thought of as a PixyCam+ as it has the same limitations but has a few more options to increase reliability. This is built off of the Jewel Detector.
 
