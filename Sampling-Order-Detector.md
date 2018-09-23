@@ -1,4 +1,4 @@
-![]()
+![](https://i.imgur.com/uCzQRoJ.png)
 **STATUS:** _NOT COMPETETION READY (Needs Accuracy Improvements)_   
 **LAST UPDATED:** _9/22/2018 DogeCV 2018.0_
 
