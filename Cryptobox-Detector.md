@@ -4,7 +4,7 @@
 
 # About
 The Cryptobox detector is used to get positions of each column inside a cryptobox. This can be used to align your robot with a certain collumn of the cryptobox.
-
+**LEGACY DETECTOR. IS NOT A `DogeCVDetector` AS OF YET**
 ### Todo
 - Better Motion tracking 
 - Col. Label Memory
