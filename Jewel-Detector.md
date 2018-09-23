@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/AhfWrGI.png)
 **STATUS:** _90% Competition Ready_   
 **LAST UPDATED:** _1/1/2017 with DogeCV 1.1_
-
+**LEGACY DETECTOR. IS NOT A `DogeCVDetector` AS OF YET**
 # About
 This detector detects the jewels on their stand and returns their orientation.
 
