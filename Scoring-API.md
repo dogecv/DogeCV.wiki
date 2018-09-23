@@ -111,6 +111,18 @@ new MaxAreaScorer(double weight);
 ### Parameters
 * `weight` - (`double`) - How Much the final difference should be multiplied by. (Ranges: 0.001 -> 0.01)
 
+## PerfectAreaScorer
+### About
+Similar to the MaxAreaScorer, this scorer uses the abs diffrence between the current area and a defined/tuned perfect area.
+### Constructor
+```java
+new PerfectAreaScorer(double perfectArea, double weight);
+```
+
+### Parameters
+* `weight` - (`double`) - How Much the final difference should be multiplied by. (Ranges: 0.001 -> 0.01)
+* `perfectArea` - (`double`) - The area we deem to be "perfect". This area would result in a diffrence of 0
+
 ## RatioScorer
 ### About
 This scorer looks for objects near a certain ratio (width/height). This is used for finding objects with a known ratio like cubes or spheres (as a bounding rent for them would be close to a ratio of 1.0). We do this by calculating the absolute difference of the width/height of a bounding rect to the perfect ration provided.
