@@ -8,7 +8,7 @@ To access the camera, DogeCV needs a `WebcamName` from the `hardwareMap`. Use th
 
 `WebcamName webcamName = hardwareMap.get(WebcamName.class, "--YOUR NAME--");`
 
-You will also need to feed DogeCV a Vuforia license key, _before_ init(). Simply add the following to your code:
+You will also need to feed DogeCV a Vuforia license key, _before_ calling `detector.init()`. Simply add the following to your code:
 
 `detector.VUFORIA_KEY = "--YOUR KEY. THEY'RE FREE FOR FTC STUDENTS--";`
 
