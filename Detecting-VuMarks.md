@@ -29,10 +29,39 @@ detector.init(hardwareMap.appContext,CameraViewDisplay.getInstance(), DogeCV.Cam
 ```
 
 This will allow DogeCV to scan for VuMarks. Now, after you have run `detector.enable()`, you'll be able to access information related to the VuMarks through four methods:
+```java
+detector.isVuMarkVisible();
+detector.findVuMark();
+detector.getRobotTranslation();
+detector.getRobotOrientation();
+```
 
-# `detector.isVuMarkVisible()`
+You can find the full method parameters below, and here is an example of how to use them, taken from within an `OpMode`:
 
-This method returns true if a VuMark is currently visible.
+```java
+@Override
+    public void loop() {
+        //Telemetry feed from VuMark Detector
+        if(detector.isVuMarkVisible()) { //Checks if a VuMark is visible right now
+            telemetry.addData("Visible Target", detector.findVuMark().name()); //Retrieves the name of the current VuMark
+            VectorF translation = detector.getRobotTranslation(); //Obtains current robot location, as a vector in inches
+            if(translation != null) {
+                telemetry.addData("Pos (in)", "{X, Y, Z} = %.1f, %.1f, %.1f",
+                        translation.get(0), translation.get(1), translation.get(2));
+            }
+            Orientation rotation = detector.getRobotOrientation(); //Obtains current robot orientation, as a set of angles in degrees
+            if(rotation != null) {
+                telemetry.addData("Rot (deg)", "{Roll, Pitch, Heading} = %.0f, %.0f, %.0f", rotation.firstAngle, rotation.secondAngle, rotation.thirdAngle);
+            }
+        }
+        else {
+            //No visible VuMark
+            telemetry.addData("Visible Target", "none");
+        }
+        // Update telemetry
+        telemetry.update();
+    }
+```
 
 ### Todo
 - More stability testing
