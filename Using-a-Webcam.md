@@ -30,7 +30,7 @@ And that's it!
  - Levi
 
 # Details
-The way the webcam integration is currently set up, it takes the Vuforia webcam feed, skips Vuforia's normal image processing, and feeds that image straight to DogeCV. To see more, take a look at the `OpenCVPipleline` constructor method, and the `Dogeforia` class.
+The way the webcam integration is currently set up, it takes the Vuforia webcam feed, skips Vuforia's normal image processing, and feeds that image straight to DogeCV. To see more, take a look at the `OpenCVPipeline` constructor method, and the `Dogeforia` class.
 
 # Changelogs
 - **2019.1**
