@@ -9,7 +9,9 @@ This is a tutorial for how to detector VuMarks using DogeCV. You will need to fe
 Next, you'll likely want to change the camera's position. Use the following three lines of code to set the position of the phone's (or webcam's) lens relative to the robot center. If you need to move in the opposite direction (e.g. if the camera is on the left), just use a negative number.
 
 `detector.setCAMERA_FORWARD_DISPLACEMENT(x);`
+
 `detector.setCAMERA_LEFT_DISPLACEMENT(y);`
+
 `detector.setCAMERA_VERTICAL_DISPLACEMENT(z);`
 
 Finally, in the method parameters for `detector.init()`, you'll need to tell DogeCV to look for VuMarks. If you're using the front or the back cameras, use the line below, setting the `CameraMode` as appropriate:
