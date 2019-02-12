@@ -14,12 +14,14 @@ WebcamName webcamName = hardwareMap.get(WebcamName.class, "--YOUR NAME--");
 You will also need to feed DogeCV a Vuforia license key, _before_ calling `detector.init()`. If you don't already have one, [this video](https://www.youtube.com/watch?v=X0ddVTQy4gQ&feature=youtu.be) explains how to get one. Then, simply add the following to your code:
 
 ```java
-detector.VUFORIA_KEY = "--YOUR KEY. THEY'RE FREE FOR FTC STUDENTS--";
+detector.VUFORIA_KEY = "--INSERT YOUR KEY HERE. THEY'RE FREE FOR FTC STUDENTS--";
 ```
 
 Finally, in the method parameters for `detector.init()`, you'll need to give DogeCV the `WebcamName` object. (The boolean is for detecting VuMarks. See that wiki page for more info).
 
-`detector.init(hardwareMap.appContext,CameraViewDisplay.getInstance(), DogeCV.CameraMode.WEBCAM, false, webcamName);`
+```java
+detector.init(hardwareMap.appContext,CameraViewDisplay.getInstance(), DogeCV.CameraMode.WEBCAM, false, webcamName);
+```
 
 And that's it!
 
