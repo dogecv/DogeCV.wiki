@@ -30,7 +30,7 @@ detector.init(hardwareMap.appContext,CameraViewDisplay.getInstance(), DogeCV.Cam
 
 This will allow DogeCV to scan for VuMarks. Now, after you have run `detector.enable()`, you'll be able to access information related to the VuMarks through four methods:
 
-#`detector.isVuMarkVisible()`
+# `detector.isVuMarkVisible()`
 
 This method returns true if a VuMark is currently visible.
 
