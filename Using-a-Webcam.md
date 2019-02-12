@@ -4,6 +4,8 @@
 # How To
 This is a tutorial for how to use a webcam with any detector in DogeCV. As this system's backend relies on Vuforia's webcam integration, you'll need to have a Vuforia key available.
 
+*If you have not done so already, you'll need to add the webcam to `hardwareMap`. Doing so is no different than any motor or servo, simply make sure to write down whatever you name it. *
+
 To access the camera, DogeCV needs a `WebcamName` from the `hardwareMap`. Use the line below to obtain it, replacing the name with whatever you called your camera in the config:
 
 `WebcamName webcamName = hardwareMap.get(WebcamName.class, "--YOUR NAME--");`
