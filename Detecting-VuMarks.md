@@ -28,7 +28,11 @@ Or, if you're using a webcam, see that tutorial, and simply replace the `detecto
 detector.init(hardwareMap.appContext,CameraViewDisplay.getInstance(), DogeCV.CameraMode.WEBCAM, true, webcamName);`
 ```
 
-This will allow DogeCV to scan for VuMarks. Now, after you have run `detector.enable()`
+This will allow DogeCV to scan for VuMarks. Now, after you have run `detector.enable()`, you'll be able to access information related to the VuMarks through four methods:
+
+#`detector.isVuMarkVisible()`
+
+This method returns true if a VuMark is currently visible.
 
 ### Todo
 - More stability testing
