@@ -1,5 +1,5 @@
-**STATUS:** _COMPETITION READY
-**LAST UPDATED:** _02/12/2019 DogeCV 2019.1_
+**STATUS:** COMPETITION READY
+**LAST UPDATED:** 02/12/2019 DogeCV 2019.1
 
 # How To
 This is a tutorial for how to use a webcam with any detector in DogeCV. As this system's backend relies on Vuforia's webcam integration, you'll need to have a Vuforia key available.
@@ -28,7 +28,7 @@ And that's it!
  - Levi
 
 # Details
-The way the webcam integration is currently set up, it takes the Vuforia webcam feed, skips Vuforia's normal image processing, and feeds that image straight to DogeCV. To see more, take a look at the OpenCVPipleline constructor method, and the Dogeforia class.
+The way the webcam integration is currently set up, it takes the Vuforia webcam feed, skips Vuforia's normal image processing, and feeds that image straight to DogeCV. To see more, take a look at the `OpenCVPipleline` constructor method, and the `Dogeforia` class.
 
 # Changelogs
 - **2019.1**
